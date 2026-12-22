@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suganya M | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Suganya M, an aspiring Full Stack Developer with a strong foundation in Java, Python, SQL, HTML, CSS, JavaScript, React.js, JDBC, and MySQL." />
+  <meta name="author" content="Suganya M" />
+  <meta name="theme-color" content="#050507" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23050507'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23ff004f' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%23ffffff'%3ESM%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Suganya M | Full Stack Developer" />
+  <meta property="og:description" content="Aspiring Full Stack Developer skilled in Java, web technologies, APIs, and database management." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle Ambient Dark + Red/Pink Glow Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+
+  <!-- Stylish Glass Navbar -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="Suganya M Home">
+        <span class="brand-mark">S</span>
+        <span class="brand-text">Suganya<span class="accent-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#work" class="nav-link">My Work</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-action-item">
+          <a href="SUGANYA%20M%20RESUME.pdf" download="SUGANYA_M_RESUME.pdf" class="nav-cta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download CV</span>
+          </a>
+        </li>
+      </ul>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== 1. SPLIT HERO ==================== -->
+    <section class="hero" id="home" aria-label="Home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Full Stack Developer &middot; Tamil Nadu, India</span>
+          </div>
+
+          <h1 class="hero-title reveal" style="--delay: 80ms">
+            Hi, I'm <span class="gradient-text">Suganya M</span>
+            <span class="hero-title-sub">Building clean web &amp; Java solutions.</span>
+          </h1>
+
+          <div class="hero-typed-row reveal" style="--delay: 140ms">
+            <span class="typed-prefix">I specialize in</span>
+            <span class="typed-text" id="typedRole">Full Stack Development</span>
+            <span class="typed-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-desc reveal" style="--delay: 200ms">
+            Aspiring Full Stack Developer with a strong foundation in Java, web technologies, and database management. Skilled in developing responsive applications, integrating APIs, and building user-friendly software solutions.
+          </p>
+
+          <div class="hero-actions reveal" style="--delay: 260ms">
+            <a href="#work" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="SUGANYA%20M%20RESUME.pdf" download="SUGANYA_M_RESUME.pdf" class="btn btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <div class="hero-socials reveal" style="--delay: 320ms">
+            <a href="https://linkedin.com/in/suganya-m-b76059325" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+            </a>
+            <a href="https://github.com/suganya2307/Suganya-M" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+            </a>
+            <a href="mailto:suganya.murugesan236@gmail.com" class="icon-circle" aria-label="Email Suganya M">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+            <a href="tel:9361761201" class="icon-circle" aria-label="Call 9361761201">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Split Hero Original Portrait (transparent PNG, face 100% unchanged) -->
+        <div class="hero-visual reveal" style="--delay: 160ms">
+          <div class="hero-frame">
+            <div class="hero-ring" aria-hidden="true"></div>
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="hero-photo-wrap">
+              <img
+                src="background.png"
+                alt="Suganya M — Full Stack Developer"
+                class="hero-photo"
+                width="848"
+                height="927"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
+
+            <div class="floating-badge badge-top" aria-hidden="true">
+              <span class="badge-val">7.88</span>
+              <span class="badge-lbl">B.E CSE CGPA</span>
+            </div>
+
+            <div class="floating-badge badge-bottom" aria-hidden="true">
+              <span class="badge-dot"></span>
+              <span>SKT Software Intern</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span class="scroll-label">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ==================== 2. ABOUT (with Skills / Experience / Education Tabs) ==================== -->
+    <section class="section section-gradient" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Original About Me Photo with subtle hover zoom -->
+          <div class="about-media reveal">
+            <div class="gradient-border about-photo-card">
+              <div class="about-photo-inner">
+                <img
+                  src="about%20me%20image.jpeg"
+                  alt="Suganya M"
+                  class="about-photo"
+                  width="1199"
+                  height="1312"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+
+            <div class="about-quick-facts">
+              <div class="fact-pill">
+                <span class="fact-key">Location</span>
+                <span class="fact-val">Tamil Nadu, India</span>
+              </div>
+              <div class="fact-pill">
+                <span class="fact-key">Languages</span>
+                <span class="fact-val">Tamil, English</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal" style="--delay: 120ms">
+            <span class="section-eyebrow">About Me</span>
+            <h2 class="section-title">Turning logic into <span class="gradient-text">impactful software</span></h2>
+            <p class="about-bio">
+              Aspiring Full Stack Developer with a strong foundation in Java, web technologies, and database management. Skilled in developing responsive applications, integrating APIs, and building user-friendly software solutions. Eager to contribute technical skills and grow in a challenging development environment.
+            </p>
+
+            <!-- Resume Stats Strip -->
+            <div class="stats-row">
+              <div class="stat-card">
+                <span class="stat-num" data-count="7.88" data-decimals="2">7.88</span>
+                <span class="stat-lbl">B.E CSE CGPA</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num" data-count="85" data-suffix="%">85%</span>
+                <span class="stat-lbl">HSC Score</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num" data-count="2">2</span>
+                <span class="stat-lbl">Projects</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num" data-count="3">3</span>
+                <span class="stat-lbl">Certifications</span>
+              </div>
+            </div>
+
+            <!-- Interactive Tabs: Skills | Experience | Education -->
+            <div class="tab-bar" role="tablist" aria-label="About details">
+              <button class="tab-btn active" type="button" role="tab" id="tab-btn-skills" aria-selected="true" aria-controls="tab-skills" data-tab="skills">
+                Skills
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="tab-btn-experience" aria-selected="false" aria-controls="tab-experience" data-tab="experience">
+                Experience
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="tab-btn-education" aria-selected="false" aria-controls="tab-education" data-tab="education">
+                Education
+              </button>
+              <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
+            </div>
+
+            <div class="tab-panels">
+              <!-- Skills Tab -->
+              <div class="tab-panel active" id="tab-skills" role="tabpanel" aria-labelledby="tab-btn-skills">
+                <ul class="detail-list">
+                  <li>
+                    <span class="detail-title">Programming Languages</span>
+                    <span class="detail-sub">Java, Python, SQL</span>
+                  </li>
+                  <li>
+                    <span class="detail-title">Web Technologies</span>
+                    <span class="detail-sub">HTML, CSS, JavaScript, React.js</span>
+                  </li>
+                  <li>
+                    <span class="detail-title">Database &amp; Connectivity</span>
+                    <span class="detail-sub">MySQL, JDBC</span>
+                  </li>
+                  <li>
+                    <span class="detail-title">APIs &amp; Integration</span>
+                    <span class="detail-sub">REST API Integration, Ollama API</span>
+                  </li>
+                  <li>
+                    <span class="detail-title">Version Control &amp; Tools</span>
+                    <span class="detail-sub">Git, GitHub, NetBeans</span>
+                  </li>
+                  <li>
+                    <span class="detail-title">Core Concepts</span>
+                    <span class="detail-sub">OOP, Data Structures, CRUD Operations</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Experience Tab -->
+              <div class="tab-panel" id="tab-experience" role="tabpanel" aria-labelledby="tab-btn-experience" hidden>
+                <div class="exp-block">
+                  <div class="exp-head">
+                    <span class="detail-title">Java Development Intern &mdash; SKT Software, Pattukkottai</span>
+                    <span class="exp-period">1 Month</span>
+                  </div>
+                  <ul class="exp-bullets">
+                    <li>Gained practical knowledge of Core Java and OOP concepts.</li>
+                    <li>Learned JDBC connectivity and MySQL database operations.</li>
+                    <li>Practiced SQL queries and CRUD operations using Java.</li>
+                  </ul>
+                </div>
+
+                <div class="certs-inline">
+                  <span class="detail-title">Certifications</span>
+                  <ul class="detail-list compact">
+                    <li>
+                      <span class="detail-sub-strong">Oracle Academy</span>
+                      <span class="detail-sub">Java Fundamentals</span>
+                    </li>
+                    <li>
+                      <span class="detail-sub-strong">SKT Software</span>
+                      <span class="detail-sub">Web Development Internship &amp; Java Development Training</span>
+                    </li>
+                    <li>
+                      <span class="detail-sub-strong">NoviTech</span>
+                      <span class="detail-sub">React.js 5 Days MasterClass</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Education Tab -->
+              <div class="tab-panel" id="tab-education" role="tabpanel" aria-labelledby="tab-btn-education" hidden>
+                <ul class="detail-list">
+                  <li>
+                    <div class="exp-head">
+                      <span class="detail-title">B.E Computer Science and Engineering</span>
+                      <span class="exp-period">2023 &ndash; 2027</span>
+                    </div>
+                    <span class="detail-sub">Government College of Engineering, Srirangam &middot; <strong>CGPA: 7.88</strong></span>
+                  </li>
+                  <li>
+                    <div class="exp-head">
+                      <span class="detail-title">Higher Secondary Certificate (HSC)</span>
+                      <span class="exp-period">2023</span>
+                    </div>
+                    <span class="detail-sub">Tamil Nadu State Board of Education &middot; <strong>Percentage: 85%</strong></span>
+                  </li>
+                  <li>
+                    <span class="detail-title">Relevant Coursework</span>
+                    <span class="detail-sub">Data Structures and Algorithms, Object Oriented Programming (Java), Database Management Systems, Operating Systems, Computer Networks</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SERVICES ==================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">What I Do</span>
+          <h2 class="section-title">My <span class="gradient-text">Services</span></h2>
+          <p class="section-subtitle">Core capabilities backed by my academic coursework, internship training, and project experience.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="gradient-border service-card spotlight-card reveal">
+            <div class="card-inner">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3 class="service-title">Web Development</h3>
+              <p class="service-desc">
+                Building responsive, user-friendly web interfaces using HTML, CSS, JavaScript, and React.js with clean layout structure and smooth interaction.
+              </p>
+              <ul class="mini-tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React.js</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="gradient-border service-card spotlight-card reveal" style="--delay: 100ms">
+            <div class="card-inner">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">Java &amp; Database Apps</h3>
+              <p class="service-desc">
+                Developing structured desktop and backend applications in Core Java using OOP concepts, JDBC connectivity, SQL queries, and MySQL CRUD operations.
+              </p>
+              <ul class="mini-tags">
+                <li>Java</li>
+                <li>JDBC</li>
+                <li>MySQL</li>
+                <li>NetBeans</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="gradient-border service-card spotlight-card reveal" style="--delay: 200ms">
+            <div class="card-inner">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4"></path>
+                  <path d="M12 18v4"></path>
+                  <path d="M4.93 4.93l2.83 2.83"></path>
+                  <path d="M16.24 16.24l2.83 2.83"></path>
+                  <path d="M2 12h4"></path>
+                  <path d="M18 12h4"></path>
+                  <path d="M4.93 19.07l2.83-2.83"></path>
+                  <path d="M16.24 7.76l2.83-2.83"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">API &amp; AI Integration</h3>
+              <p class="service-desc">
+                Integrating REST APIs and Ollama API into modern applications to deliver dynamic data workflows and AI-powered user experiences deployed on Vercel.
+              </p>
+              <ul class="mini-tags">
+                <li>REST API</li>
+                <li>Ollama API</li>
+                <li>Git &amp; GitHub</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. MY WORK (Projects + Certifications) ==================== -->
+    <section class="section section-gradient" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Portfolio</span>
+          <h2 class="section-title">My <span class="gradient-text">Work</span></h2>
+          <p class="section-subtitle">Actual projects built with Java, MySQL, JDBC, and AI API integration.</p>
+        </div>
+
+        <div class="work-grid">
+          <!-- Project 1: Library Management System -->
+          <article class="gradient-border project-card spotlight-card reveal">
+            <div class="project-inner">
+              <div class="project-visual zoom-surface">
+                <div class="project-mock mock-lms">
+                  <div class="mock-bar">
+                    <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+                    <span class="mock-file">LibraryManagementSystem.java</span>
+                  </div>
+                  <div class="mock-screen">
+                    <div class="mock-head">
+                      <span>Desktop Database App</span>
+                      <span class="mock-pill">JDBC &middot; MySQL</span>
+                    </div>
+                    <div class="mock-table">
+                      <div class="mock-row"><span></span><span></span><span></span></div>
+                      <div class="mock-row"><span></span><span></span><span></span></div>
+                      <div class="mock-row"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="mock-code">SELECT * FROM library_records;</div>
+                  </div>
+                </div>
+                <div class="project-overlay">
+                  <button type="button" class="overlay-btn" data-project="lms">
+                    <span>Project Details</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category">Desktop Application</span>
+                  <span class="project-num">01</span>
+                </div>
+                <h3 class="project-title">Library Management System</h3>
+                <p class="project-desc">
+                  Developed a desktop application to manage library records using Java and MySQL, built with JDBC database connectivity in NetBeans.
+                </p>
+                <ul class="mini-tags">
+                  <li>Java</li>
+                  <li>JDBC</li>
+                  <li>MySQL</li>
+                  <li>NetBeans</li>
+                </ul>
+                <div class="project-actions">
+                  <button type="button" class="text-link" data-project="lms">
+                    <span>View Details</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </button>
+                  <a href="https://github.com/suganya2307/Suganya-M" target="_blank" rel="noopener noreferrer" class="text-link muted">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: AI Chatbot Application -->
+          <article class="gradient-border project-card spotlight-card reveal" style="--delay: 140ms">
+            <div class="project-inner">
+              <div class="project-visual zoom-surface">
+                <div class="project-mock mock-ai">
+                  <div class="mock-bar">
+                    <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+                    <span class="mock-file">AI Chatbot &middot; Ollama API</span>
+                  </div>
+                  <div class="mock-screen mock-chat">
+                    <div class="bubble bubble-user">How does API integration work?</div>
+                    <div class="bubble bubble-bot">
+                      <span class="bot-pulse"></span>
+                      <span>Connecting your interface to the Ollama API enables intelligent, real-time responses.</span>
+                    </div>
+                    <div class="mock-input">
+                      <span>Type a message...</span>
+                      <span class="send-arrow">&#10148;</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-overlay">
+                  <button type="button" class="overlay-btn" data-project="chatbot">
+                    <span>Project Details</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category">Web App &middot; Vercel Deployment</span>
+                  <span class="project-num">02</span>
+                </div>
+                <h3 class="project-title">AI Chatbot Application</h3>
+                <p class="project-desc">
+                  Developed an AI-powered chatbot with API integration and deployed it using Vercel.
+                </p>
+                <ul class="mini-tags">
+                  <li>Next.js</li>
+                  <li>Ollama API</li>
+                  <li>Vercel</li>
+                </ul>
+                <div class="project-actions">
+                  <button type="button" class="text-link" data-project="chatbot">
+                    <span>View Details</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </button>
+                  <a href="https://github.com/suganya2307/Suganya-M" target="_blank" rel="noopener noreferrer" class="text-link muted">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Certifications Highlight Strip -->
+        <div class="certs-strip reveal">
+          <div class="certs-strip-head">
+            <span class="section-eyebrow">Verified Learning</span>
+            <h3>Certifications</h3>
+          </div>
+          <div class="certs-row">
+            <div class="cert-pill">
+              <span class="cert-issuer">Oracle Academy</span>
+              <span class="cert-name">Java Fundamentals</span>
+            </div>
+            <div class="cert-pill">
+              <span class="cert-issuer">SKT Software</span>
+              <span class="cert-name">Web Development Internship &amp; Java Development Training</span>
+            </div>
+            <div class="cert-pill">
+              <span class="cert-issuer">NoviTech</span>
+              <span class="cert-name">React.js 5 Days MasterClass</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-cta reveal">
+          <a href="https://github.com/suganya2307/Suganya-M" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+            <span>See More on GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CONTACT ==================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-left reveal">
+            <span class="section-eyebrow">Contact Me</span>
+            <h2 class="section-title">Let's build something <span class="gradient-text">together</span></h2>
+            <p class="contact-desc">
+              Eager to contribute my technical skills and grow in a challenging software development environment. Reach out directly or send a message using the form.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <div class="contact-meta">
+                  <span class="contact-lbl">Email</span>
+                  <a href="mailto:suganya.murugesan236@gmail.com" class="contact-val">suganya.murugesan236@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="suganya.murugesan236@gmail.com" aria-label="Copy email address" title="Copy email">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div class="contact-meta">
+                  <span class="contact-lbl">Phone</span>
+                  <a href="tel:9361761201" class="contact-val">9361761201</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="9361761201" aria-label="Copy phone number" title="Copy phone">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div class="contact-meta">
+                  <span class="contact-lbl">Location</span>
+                  <span class="contact-val">Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://linkedin.com/in/suganya-m-b76059325" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </a>
+              <a href="https://github.com/suganya2307/Suganya-M" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </a>
+              <a href="SUGANYA%20M%20RESUME.pdf" download="SUGANYA_M_RESUME.pdf" class="btn btn-primary btn-sm">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download CV</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-right reveal" style="--delay: 120ms">
+            <form class="gradient-border contact-form" id="contactForm" name="submit-to-google-sheet" novalidate>
+              <div class="card-inner">
+                <div class="form-head">
+                  <h3>Send a Message</h3>
+                  <span class="form-sub">Direct response to Suganya M</span>
+                </div>
+
+                <!-- Honeypot spam trap -->
+                <input type="text" name="website" id="hpWebsite" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="contactName">Your Name <span aria-hidden="true">*</span></label>
+                    <input type="text" id="contactName" name="Name" placeholder="Full name" required autocomplete="name" />
+                    <small class="field-error" id="errorName" role="alert"></small>
+                  </div>
+                  <div class="form-group">
+                    <label for="contactEmail">Your Email <span aria-hidden="true">*</span></label>
+                    <input type="email" id="contactEmail" name="Email" placeholder="name@domain.com" required autocomplete="email" />
+                    <small class="field-error" id="errorEmail" role="alert"></small>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactSubject">Subject <span aria-hidden="true">*</span></label>
+                  <input type="text" id="contactSubject" name="Subject" placeholder="Internship, project, or collaboration" required />
+                  <small class="field-error" id="errorSubject" role="alert"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactMessage">Message <span aria-hidden="true">*</span></label>
+                  <textarea id="contactMessage" name="Message" rows="5" placeholder="Write your message here..." required></textarea>
+                  <small class="field-error" id="errorMessage" role="alert"></small>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                  <span class="btn-label">Send Message</span>
+                  <span class="btn-spinner" aria-hidden="true"></span>
+                  <svg class="btn-icon-send" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+
+                <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card gradient-border">
+      <div class="modal-inner">
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <span class="section-eyebrow" id="modalCategory">Project</span>
+        <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-section">
+          <span class="modal-label">Technologies Used</span>
+          <ul class="mini-tags" id="modalTags"></ul>
+        </div>
+        <div class="modal-section">
+          <span class="modal-label">Highlights</span>
+          <ul class="exp-bullets" id="modalHighlights"></ul>
+        </div>
+        <div class="modal-footer">
+          <a href="https://github.com/suganya2307/Suganya-M" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="modalGithub">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+            <span>Open GitHub Profile</span>
+          </a>
+          <button type="button" class="btn btn-outline btn-sm" id="modalDone">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark">S</span>
+          <span class="brand-text">Suganya<span class="accent-dot">.</span></span>
+        </a>
+        <p>&copy; <span id="currentYear">2026</span> Suganya M. Crafted with HTML, CSS &amp; JavaScript.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">My Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
