@@ -132,37 +132,34 @@ function initTypedRole() {
   const target = document.getElementById('typedRole');
   if (!target) return;
 
-  const roles = ['Full Stack Development', 'Java & MySQL Applications', 'API & AI Integration'];
+  const role = 'Full Stack Development';
+  target.textContent = role;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    target.textContent = roles[0];
     return;
   }
 
-  let r = 0;
-  let c = roles[0].length;
+  let charIndex = role.length;
   let deleting = false;
 
   const tick = () => {
-    const word = roles[r];
     if (!deleting) {
-      c += 1;
-      target.textContent = word.slice(0, c);
-      if (c >= word.length) {
+      charIndex += 1;
+      target.textContent = role.slice(0, charIndex);
+      if (charIndex >= role.length) {
         deleting = true;
-        window.setTimeout(tick, 2200);
+        window.setTimeout(tick, 2400);
         return;
       }
-      window.setTimeout(tick, 62);
+      window.setTimeout(tick, 68);
     } else {
-      c -= 1;
-      target.textContent = word.slice(0, c);
-      if (c <= 0) {
+      charIndex -= 1;
+      target.textContent = role.slice(0, charIndex);
+      if (charIndex <= 0) {
         deleting = false;
-        r = (r + 1) % roles.length;
         window.setTimeout(tick, 320);
         return;
       }
-      window.setTimeout(tick, 34);
+      window.setTimeout(tick, 38);
     }
   };
 
